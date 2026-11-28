@@ -12,13 +12,16 @@ options:
 
 settings:
   base:
-    MARKETING_VERSION: "0.1.0"
+    MARKETING_VERSION: "1.0"
     CURRENT_PROJECT_VERSION: "1"
     SWIFT_VERSION: "5.0"
     TARGETED_DEVICE_FAMILY: "1,2" # iPhone and iPad
     CODE_SIGN_STYLE: Automatic
     DEVELOPMENT_TEAM: "" # your Apple Developer team ID (Xcode → Signing & Capabilities)
     DEAD_CODE_STRIPPING: YES
+    # Free Apple ID test builds: ios/scripts/install-free.sh sets this to ".dev" so the real App Store
+    # bundle IDs (com.writekhmer.keyboard…) are not claimed by a personal team. Empty for App Store builds.
+    WK_ID_SUFFIX: ""
 
 targets:
   WriteKhmer:
@@ -59,7 +62,7 @@ targets:
           - UIInterfaceOrientationLandscapeRight
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.writekhmer.keyboard
+        PRODUCT_BUNDLE_IDENTIFIER: com.writekhmer.keyboard$(WK_ID_SUFFIX)
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
 
@@ -96,7 +99,7 @@ targets:
             RequestsOpenAccess: true
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.writekhmer.keyboard.keyboard
+        PRODUCT_BUNDLE_IDENTIFIER: com.writekhmer.keyboard$(WK_ID_SUFFIX).keyboard
         APPLICATION_EXTENSION_API_ONLY: YES
 
 schemes:

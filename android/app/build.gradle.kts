@@ -24,8 +24,8 @@ android {
         applicationId = "com.writekhmer.keyboard"
         minSdk = 26          // Android 8.0
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2      // must go up by at least 1 for every Play upload / update
+        versionName = "1.0"
     }
 
     signingConfigs {

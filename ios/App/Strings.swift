@@ -80,6 +80,8 @@ enum Strings {
         "settings_clear_words_done": ("✓ Learned words cleared", "✓ បានសម្អាតពាក្យដែលបានរៀន"),
         "words_need_full_access": ("Turn on “Allow Full Access” for Write Khmer (Settings → Write Khmer → Keyboards) to see and manage learned words here. Without it, the keyboard keeps them to itself.",
                                    "សូមបើក «អនុញ្ញាតការចូលប្រើពេញលេញ» សម្រាប់ សរសេរខ្មែរ (ការកំណត់ → សរសេរខ្មែរ → ក្ដារចុច) ដើម្បីមើល និងគ្រប់គ្រងពាក្យដែលបានរៀននៅទីនេះ។ បើគ្មានវាទេ ក្ដារចុចរក្សាទុកពាក្យទាំងនោះតែខ្លួនឯង។"),
+        "words_no_app_group": ("This test version can't show learned words here. The keyboard still learns and suggests them; the full version (from the App Store or TestFlight) shows them in this list.",
+                               "កំណែសាកល្បងនេះ មិនអាចបង្ហាញពាក្យដែលបានរៀននៅទីនេះបានទេ។ ក្ដារចុចនៅតែរៀន និងណែនាំពាក្យទាំងនោះ។ កំណែពេញលេញ (ពី App Store ឬ TestFlight) បង្ហាញវានៅក្នុងបញ្ជីនេះ។"),
         "cancel": ("Cancel", "បោះបង់"),
         "words_title": ("Learned words (%d)", "ពាក្យដែលបានរៀន (%d)"),
         "words_search": ("Search", "ស្វែងរក"),

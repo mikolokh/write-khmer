@@ -69,7 +69,10 @@ struct LearnedWordsView: View {
     var body: some View {
         let shown = query.isEmpty ? words : words.filter { $0.localizedCaseInsensitiveContains(query) }
         List {
-            if !model.fullAccess && words.isEmpty {
+            if SharedStore.groupContainer == nil {
+                // test build signed with a free Apple ID: no App Group, the keyboard keeps its words itself
+                Text(model.t("words_no_app_group")).foregroundColor(.secondary)
+            } else if !model.fullAccess && words.isEmpty {
                 Text(model.t("words_need_full_access")).foregroundColor(.secondary)
             } else if words.isEmpty {
                 Text(model.t("words_empty")).foregroundColor(.secondary)
