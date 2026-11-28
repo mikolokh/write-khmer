@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../../../schemas/layout.schema.json",
+  "id": "en-qwerty",
+  "version": 1,
+  "name": { "en": "English (QWERTY)", "km": "អង់គ្លេស (QWERTY)" },
+  "language": "en",
+  "shiftBehavior": "uppercase",
+  "digits": "arabic",
+  "import": ["symbols"],
+  "pages": [
+    {
+      "id": "letters",
+      "rows": [
+        {
+          "only": "5row",
+          "keys": [
+            { "main": "1", "sub": "!" }, { "main": "2", "sub": "@" }, { "main": "3", "sub": "#" },
+            { "main": "4", "sub": "$" }, { "main": "5", "sub": "%" }, { "main": "6", "sub": "^" },
+            { "main": "7", "sub": "&" }, { "main": "8", "sub": "*" }, { "main": "9", "sub": "(" },
+            { "main": "0", "sub": ")" }
+          ]
+        },
+        {
+          "only": "4row",
+          "keys": [
+            { "main": "q", "sub": "1" }, { "main": "w", "sub": "2" }, { "main": "e", "sub": "3", "variants": ["é", "è", "ê", "ë"] },
+            { "main": "r", "sub": "4" }, { "main": "t", "sub": "5" }, { "main": "y", "sub": "6" },
+            { "main": "u", "sub": "7", "variants": ["ú", "ù", "û", "ü"] }, { "main": "i", "sub": "8", "variants": ["í", "ì", "î", "ï"] },
+            { "main": "o", "sub": "9", "variants": ["ó", "ò", "ô", "ö"] }, { "main": "p", "sub": "0" }
+          ]
+        },
+        {
+          "only": "5row",
+          "keys": [
+            { "main": "q", "sub": "~" }, { "main": "w", "sub": "`" }, { "main": "e", "sub": "€", "variants": ["é", "è", "ê", "ë"] },
+            { "main": "r", "sub": "£" }, { "main": "t", "sub": "¥" }, { "main": "y", "sub": "°" },
+            { "main": "u", "sub": "[", "variants": ["ú", "ù", "û", "ü"] }, { "main": "i", "sub": "]", "variants": ["í", "ì", "î", "ï"] },
+            { "main": "o", "sub": "{", "variants": ["ó", "ò", "ô", "ö"] }, { "main": "p", "sub": "}" }
+          ]
+        },
+        {
+          "only": "4row",
+          "keys": [
+            { "main": "a", "sub": "@", "variants": ["á", "à", "â", "ä"] }, { "main": "s", "sub": "#" }, { "main": "d", "sub": "$" },
+            { "main": "f", "sub": "&" }, { "main": "g", "sub": "*" }, { "main": "h", "sub": "(" },
+            { "main": "j", "sub": ")" }, { "main": "k", "sub": "%" }, { "main": "l", "sub": "\"" }
+          ]
+        },
+        {
+          "only": "5row",
+          "keys": [
+            { "main": "a", "sub": "-", "variants": ["á", "à", "â", "ä"] }, { "main": "s", "sub": "_" }, { "main": "d", "sub": "/" },
+            { "main": "f", "sub": ":" }, { "main": "g", "sub": ";" }, { "main": "h", "sub": "\"" },
+            { "main": "j", "sub": "=" }, { "main": "k", "sub": "+" }, { "main": "l", "sub": "|" }
+          ]
+        },
+        {
+          "only": "4row",
+          "keys": [
+            { "type": "shift", "label": "⇧", "width": 1.5, "a11y": { "en": "shift", "km": "ប្ដូរ" } },
+            { "main": "z", "sub": "-" }, { "main": "x", "sub": "+" }, { "main": "c", "sub": "=", "variants": ["ç"] },
+            { "main": "v", "sub": "/" }, { "main": "b", "sub": ";" }, { "main": "n", "sub": ":", "variants": ["ñ"] },
+            { "main": "m", "sub": "_" },
+            { "type": "backspace", "label": "⌫", "width": 1.5, "a11y": { "en": "delete", "km": "លុប" } }
+          ]
+        },
+        {
+          "only": "5row",
+          "keys": [
+            { "type": "shift", "label": "⇧", "width": 1.5, "a11y": { "en": "shift", "km": "ប្ដូរ" } },
+            { "main": "z", "sub": "<" }, { "main": "x", "sub": ">" }, { "main": "c", "sub": "©", "variants": ["ç"] },
+            { "main": "v", "sub": "\\" }, { "main": "b", "sub": "•" }, { "main": "n", "sub": "×", "variants": ["ñ"] },
+            { "main": "m", "sub": "÷" },
+            { "type": "backspace", "label": "⌫", "width": 1.5, "a11y": { "en": "delete", "km": "លុប" } }
+          ]
+        },
+        {
+          "keys": [
+            { "type": "page", "target": "symbols", "label": "123", "width": 1.5, "a11y": { "en": "numbers and symbols", "km": "លេខ និងនិមិត្តសញ្ញា" } },
+            { "type": "language", "label": "🌐", "a11y": { "en": "switch language", "km": "ប្ដូរភាសា" } },
+            { "main": "?", "sub": "!", "a11y": { "en": "question mark", "km": "សញ្ញាសួរ" } },
+            { "type": "space", "label": "space", "width": 3.5, "a11y": { "en": "space", "km": "ដកឃ្លា" } },
+            { "main": ".", "sub": "…", "variants": ["!", ";", ":"] },
+            { "main": ",", "sub": "'" },
+            { "type": "enter", "label": "⏎", "width": 1.5, "a11y": { "en": "return", "km": "បញ្ចូល" } }
+          ]
+        }
+      ]
+    }
+  ]
+}

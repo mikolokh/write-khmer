@@ -1,0 +1,234 @@
+[
+  {
+    "id": "classic-light", "name": { "en": "Classic Light", "km": "ភ្លឺបុរាណ" }, "appearance": "light",
+    "background": { "type": "solid", "color": "#D1D4DA" },
+    "key": { "color": "#FFFFFF", "cornerRadius": 6, "shadowColor": "#0000004D", "shadowRadius": 0, "shadowOffsetY": 1 },
+    "functionKey": { "color": "#ADB3BC" },
+    "label": { "mainColor": "#111111", "subColor": "#4A4F57" },
+    "suggestionBar": { "background": "#D1D4DA", "text": "#111111", "highlight": "#0B57D0" },
+    "popup": { "background": "#FFFFFF", "text": "#111111" }
+  },
+  {
+    "id": "classic-dark", "name": { "en": "Classic Dark", "km": "ងងឹតបុរាណ" }, "appearance": "dark",
+    "background": { "type": "solid", "color": "#1B1B1D" },
+    "key": { "color": "#3A3A3C", "shadowColor": "#00000099" },
+    "functionKey": { "color": "#2A2A2C" },
+    "label": { "mainColor": "#FFFFFF", "subColor": "#C7C7CC" },
+    "suggestionBar": { "background": "#1B1B1D", "text": "#FFFFFF", "highlight": "#8AB4F8" },
+    "popup": { "background": "#4A4A4D", "text": "#FFFFFF" }
+  },
+  {
+    "id": "amoled-black", "name": { "en": "AMOLED Black", "km": "ខ្មៅ AMOLED" }, "appearance": "dark",
+    "background": { "type": "solid", "color": "#000000" },
+    "key": { "color": "#121212", "shadowColor": "#00000000", "borderWidth": 1, "borderColor": "#2A2A2A" },
+    "functionKey": { "color": "#0A0A0A" },
+    "label": { "mainColor": "#FFFFFF", "subColor": "#B0B0B0" },
+    "suggestionBar": { "background": "#000000", "text": "#FFFFFF", "highlight": "#BB86FC" },
+    "popup": { "background": "#1F1F1F", "text": "#FFFFFF" },
+    "pressAnimation": "glow"
+  },
+  {
+    "id": "high-contrast-light", "name": { "en": "High Contrast Light", "km": "កម្រិតពន្លឺខ្ពស់ (ភ្លឺ)" }, "appearance": "light",
+    "background": { "type": "solid", "color": "#FFFFFF" },
+    "key": { "color": "#FFFFFF", "borderWidth": 2, "borderColor": "#000000", "shadowColor": "#00000000" },
+    "functionKey": { "color": "#E0E0E0" },
+    "label": { "mainColor": "#000000", "subColor": "#000000", "mainSize": 24, "subSize": 13 },
+    "suggestionBar": { "background": "#FFFFFF", "text": "#000000", "highlight": "#0000CC" },
+    "popup": { "background": "#000000", "text": "#FFFFFF" },
+    "pressAnimation": "none"
+  },
+  {
+    "id": "high-contrast-dark", "name": { "en": "High Contrast Dark", "km": "កម្រិតពន្លឺខ្ពស់ (ងងឹត)" }, "appearance": "dark",
+    "background": { "type": "solid", "color": "#000000" },
+    "key": { "color": "#000000", "borderWidth": 2, "borderColor": "#FFFF00", "shadowColor": "#00000000" },
+    "functionKey": { "color": "#1A1A1A" },
+    "label": { "mainColor": "#FFFF00", "subColor": "#FFFFFF", "mainSize": 24, "subSize": 13 },
+    "suggestionBar": { "background": "#000000", "text": "#FFFF00", "highlight": "#FFFFFF" },
+    "popup": { "background": "#FFFF00", "text": "#000000" },
+    "pressAnimation": "none"
+  },
+  {
+    "id": "angkor-gold", "name": { "en": "Angkor Gold", "km": "មាសអង្គរ" }, "appearance": "dark",
+    "background": { "type": "gradient", "color": "#2B1D08", "colors": ["#2B1D08", "#6B4E16"], "angle": 135 },
+    "key": { "color": "#1F1606", "opacity": 0.9, "cornerRadius": 8, "borderWidth": 1, "borderColor": "#C9A24A66" },
+    "functionKey": { "color": "#140E04", "opacity": 0.9 },
+    "label": { "mainColor": "#F7D774", "subColor": "#E0B850", "font": "kantumruyPro" },
+    "suggestionBar": { "background": "#1F1606", "text": "#F7D774", "highlight": "#FFE9A8" },
+    "popup": { "background": "#F7D774", "text": "#1F1606" }
+  },
+  {
+    "id": "silk-red", "name": { "en": "Silk Red", "km": "សូត្រក្រហម" }, "appearance": "dark",
+    "background": { "type": "gradient", "color": "#5A0A14", "colors": ["#5A0A14", "#9E1B2A"], "angle": 90 },
+    "key": { "color": "#3D060E", "opacity": 0.92, "cornerRadius": 8 },
+    "functionKey": { "color": "#2A0409", "opacity": 0.92 },
+    "label": { "mainColor": "#FFE8C2", "subColor": "#F2B880", "font": "kantumruyPro" },
+    "suggestionBar": { "background": "#3D060E", "text": "#FFE8C2", "highlight": "#F2B880" },
+    "popup": { "background": "#FFE8C2", "text": "#3D060E" }
+  },
+  {
+    "id": "lotus-pink", "name": { "en": "Lotus Pink", "km": "ផ្កាឈូកពណ៌ផ្កាឈូក" }, "appearance": "light",
+    "background": { "type": "gradient", "color": "#FCE4EC", "colors": ["#FCE4EC", "#F8BBD0"], "angle": 90 },
+    "key": { "color": "#FFFFFF", "opacity": 0.95, "cornerRadius": 10 },
+    "functionKey": { "color": "#F48FB1" },
+    "label": { "mainColor": "#4A1030", "subColor": "#8A2050" },
+    "suggestionBar": { "background": "#FFFFFF", "text": "#4A1030", "highlight": "#AD1457" },
+    "popup": { "background": "#4A1030", "text": "#FFFFFF" }
+  },
+  {
+    "id": "mekong-blue", "name": { "en": "Mekong Blue", "km": "ខៀវមេគង្គ" }, "appearance": "dark",
+    "background": { "type": "gradient", "color": "#0B2545", "colors": ["#0B2545", "#13315C"], "angle": 90 },
+    "key": { "color": "#1D4E89" },
+    "functionKey": { "color": "#134074" },
+    "label": { "mainColor": "#FFFFFF", "subColor": "#CDE7FF" },
+    "suggestionBar": { "background": "#0B2545", "text": "#FFFFFF", "highlight": "#8FD3FF" },
+    "popup": { "background": "#FFFFFF", "text": "#1D4E89" }
+  },
+  {
+    "id": "rice-field", "name": { "en": "Rice Field", "km": "វាលស្រែ" }, "appearance": "light",
+    "background": { "type": "gradient", "color": "#E8F5E9", "colors": ["#E8F5E9", "#C8E6C9"], "angle": 90 },
+    "key": { "color": "#FFFFFF", "cornerRadius": 8 },
+    "functionKey": { "color": "#A5D6A7" },
+    "label": { "mainColor": "#1B4D1F", "subColor": "#2E6B32" },
+    "suggestionBar": { "background": "#FFFFFF", "text": "#1B4D1F", "highlight": "#2E7D32" },
+    "popup": { "background": "#1B4D1F", "text": "#FFFFFF" }
+  },
+  {
+    "id": "sunset", "name": { "en": "Sunset", "km": "ថ្ងៃលិច" }, "appearance": "dark",
+    "background": { "type": "gradient", "color": "#FF5F6D", "colors": ["#FF5F6D", "#FFC371"], "angle": 135 },
+    "key": { "color": "#2D1B2E", "opacity": 0.85, "cornerRadius": 10 },
+    "functionKey": { "color": "#1E1020", "opacity": 0.85 },
+    "label": { "mainColor": "#FFFFFF", "subColor": "#FFD6A5" },
+    "suggestionBar": { "background": "#2D1B2E", "text": "#FFFFFF", "highlight": "#FFC371" },
+    "popup": { "background": "#FFFFFF", "text": "#2D1B2E" }
+  },
+  {
+    "id": "ocean", "name": { "en": "Ocean", "km": "មហាសមុទ្រ" }, "appearance": "dark",
+    "background": { "type": "gradient", "color": "#005BEA", "colors": ["#00C6FB", "#005BEA"], "angle": 90 },
+    "key": { "color": "#0A2540", "opacity": 0.85, "cornerRadius": 10 },
+    "functionKey": { "color": "#061829", "opacity": 0.85 },
+    "label": { "mainColor": "#FFFFFF", "subColor": "#9BE7FF" },
+    "suggestionBar": { "background": "#0A2540", "text": "#FFFFFF", "highlight": "#9BE7FF" },
+    "popup": { "background": "#FFFFFF", "text": "#0A2540" },
+    "pressAnimation": "ripple"
+  },
+  {
+    "id": "aurora", "name": { "en": "Aurora", "km": "ពន្លឺខាងជើង" }, "appearance": "dark",
+    "background": { "type": "gradient", "color": "#0F2027", "colors": ["#0F2027", "#203A43", "#2C5364"], "angle": 90 },
+    "key": { "color": "#203A43", "cornerRadius": 8 },
+    "functionKey": { "color": "#15272E" },
+    "label": { "mainColor": "#E0FFF7", "subColor": "#7FFFD4" },
+    "suggestionBar": { "background": "#0F2027", "text": "#E0FFF7", "highlight": "#7FFFD4" },
+    "popup": { "background": "#E0FFF7", "text": "#203A43" }
+  },
+  {
+    "id": "neon-cyber", "name": { "en": "Neon Cyber", "km": "នីអុងស៊ីប័រ" }, "appearance": "dark",
+    "background": { "type": "solid", "color": "#0D0221" },
+    "key": { "color": "#1A0B3D", "borderWidth": 1, "borderColor": "#FF2A6D", "shadowColor": "#FF2A6D66", "shadowRadius": 4, "shadowOffsetY": 0 },
+    "functionKey": { "color": "#120630" },
+    "label": { "mainColor": "#05D9E8", "subColor": "#FF5C8D" },
+    "suggestionBar": { "background": "#0D0221", "text": "#05D9E8", "highlight": "#FF5C8D" },
+    "popup": { "background": "#05D9E8", "text": "#0D0221" },
+    "pressAnimation": "glow"
+  },
+  {
+    "id": "neon-green", "name": { "en": "Neon Green", "km": "នីអុងបៃតង" }, "appearance": "dark",
+    "background": { "type": "solid", "color": "#050505" },
+    "key": { "color": "#111A11", "borderWidth": 1, "borderColor": "#39FF1466", "shadowColor": "#39FF1444", "shadowRadius": 4, "shadowOffsetY": 0 },
+    "functionKey": { "color": "#0A120A" },
+    "label": { "mainColor": "#39FF14", "subColor": "#C6FF00" },
+    "suggestionBar": { "background": "#050505", "text": "#39FF14", "highlight": "#C6FF00" },
+    "popup": { "background": "#39FF14", "text": "#050505" },
+    "pressAnimation": "glow"
+  },
+  {
+    "id": "pastel-mint", "name": { "en": "Pastel Mint", "km": "បៃតងស្រាល" }, "appearance": "light",
+    "background": { "type": "solid", "color": "#E0F7F1" },
+    "key": { "color": "#FFFFFF", "cornerRadius": 12, "shadowColor": "#00000022" },
+    "functionKey": { "color": "#B2EBDD" },
+    "label": { "mainColor": "#134E4A", "subColor": "#0F766E" },
+    "suggestionBar": { "background": "#E0F7F1", "text": "#134E4A", "highlight": "#0F766E" },
+    "popup": { "background": "#134E4A", "text": "#FFFFFF" }
+  },
+  {
+    "id": "pastel-lavender", "name": { "en": "Pastel Lavender", "km": "ស្វាយស្រាល" }, "appearance": "light",
+    "background": { "type": "solid", "color": "#EDE7F6" },
+    "key": { "color": "#FFFFFF", "cornerRadius": 12, "shadowColor": "#00000022" },
+    "functionKey": { "color": "#D1C4E9" },
+    "label": { "mainColor": "#311B92", "subColor": "#5E35B1" },
+    "suggestionBar": { "background": "#EDE7F6", "text": "#311B92", "highlight": "#5E35B1" },
+    "popup": { "background": "#311B92", "text": "#FFFFFF" }
+  },
+  {
+    "id": "pastel-peach", "name": { "en": "Pastel Peach", "km": "ពណ៌ផ្លែប៉ែស" }, "appearance": "light",
+    "background": { "type": "solid", "color": "#FFE5D9" },
+    "key": { "color": "#FFFFFF", "cornerRadius": 12, "shadowColor": "#00000022" },
+    "functionKey": { "color": "#FFCAB0" },
+    "label": { "mainColor": "#5A2D0C", "subColor": "#9A4A16" },
+    "suggestionBar": { "background": "#FFE5D9", "text": "#5A2D0C", "highlight": "#9A4A16" },
+    "popup": { "background": "#5A2D0C", "text": "#FFFFFF" }
+  },
+  {
+    "id": "sandstone", "name": { "en": "Sandstone", "km": "ថ្មភក់" }, "appearance": "light",
+    "background": { "type": "solid", "color": "#D9C7A7" },
+    "key": { "color": "#F3E9D7", "cornerRadius": 4 },
+    "functionKey": { "color": "#C4AE86" },
+    "label": { "mainColor": "#3E2C14", "subColor": "#6B4F2A", "font": "kantumruyPro" },
+    "suggestionBar": { "background": "#F3E9D7", "text": "#3E2C14", "highlight": "#6B4F2A" },
+    "popup": { "background": "#3E2C14", "text": "#F3E9D7" }
+  },
+  {
+    "id": "forest", "name": { "en": "Forest", "km": "ព្រៃឈើ" }, "appearance": "dark",
+    "background": { "type": "solid", "color": "#0B3D2E" },
+    "key": { "color": "#14532D", "cornerRadius": 8 },
+    "functionKey": { "color": "#0E4023" },
+    "label": { "mainColor": "#ECFDF5", "subColor": "#A7F3D0" },
+    "suggestionBar": { "background": "#0B3D2E", "text": "#ECFDF5", "highlight": "#A7F3D0" },
+    "popup": { "background": "#ECFDF5", "text": "#14532D" }
+  },
+  {
+    "id": "graphite", "name": { "en": "Graphite", "km": "ក្រាហ្វីត" }, "appearance": "dark",
+    "background": { "type": "solid", "color": "#2B2D31" },
+    "key": { "color": "#44474D", "cornerRadius": 6 },
+    "functionKey": { "color": "#36383D" },
+    "label": { "mainColor": "#F2F3F5", "subColor": "#D0D4DA" },
+    "suggestionBar": { "background": "#2B2D31", "text": "#F2F3F5", "highlight": "#A8C7FA" },
+    "popup": { "background": "#F2F3F5", "text": "#2B2D31" }
+  },
+  {
+    "id": "royal-purple", "name": { "en": "Royal Purple", "km": "ស្វាយរាជ" }, "appearance": "dark",
+    "background": { "type": "gradient", "color": "#2E1065", "colors": ["#2E1065", "#5B21B6"], "angle": 135 },
+    "key": { "color": "#3B0764", "opacity": 0.9, "cornerRadius": 10 },
+    "functionKey": { "color": "#2A0548", "opacity": 0.9 },
+    "label": { "mainColor": "#FDE68A", "subColor": "#E9D5FF" },
+    "suggestionBar": { "background": "#2E1065", "text": "#FDE68A", "highlight": "#E9D5FF" },
+    "popup": { "background": "#FDE68A", "text": "#3B0764" }
+  },
+  {
+    "id": "monsoon", "name": { "en": "Monsoon", "km": "រដូវវស្សា" }, "appearance": "dark",
+    "background": { "type": "gradient", "color": "#232526", "colors": ["#232526", "#414345"], "angle": 90 },
+    "key": { "color": "#2F3133", "cornerRadius": 8 },
+    "functionKey": { "color": "#252729" },
+    "label": { "mainColor": "#E8F1F2", "subColor": "#9FD3E0" },
+    "suggestionBar": { "background": "#232526", "text": "#E8F1F2", "highlight": "#9FD3E0" },
+    "popup": { "background": "#E8F1F2", "text": "#2F3133" },
+    "pressAnimation": "ripple"
+  },
+  {
+    "id": "coffee", "name": { "en": "Coffee", "km": "កាហ្វេ" }, "appearance": "dark",
+    "background": { "type": "solid", "color": "#3E2723" },
+    "key": { "color": "#5D4037", "cornerRadius": 8 },
+    "functionKey": { "color": "#4E342E" },
+    "label": { "mainColor": "#FFF8E1", "subColor": "#FFCC80" },
+    "suggestionBar": { "background": "#3E2723", "text": "#FFF8E1", "highlight": "#FFCC80" },
+    "popup": { "background": "#FFF8E1", "text": "#5D4037" }
+  },
+  {
+    "id": "temple-night", "name": { "en": "Temple Night", "km": "រាត្រីប្រាសាទ" }, "appearance": "dark",
+    "background": { "type": "gradient", "color": "#0B1026", "colors": ["#0B1026", "#1F2A5A", "#3A2C5E"], "angle": 90 },
+    "key": { "color": "#141B3D", "opacity": 0.9, "cornerRadius": 8, "borderWidth": 1, "borderColor": "#D4AF3755" },
+    "functionKey": { "color": "#0D1330", "opacity": 0.9 },
+    "label": { "mainColor": "#F5E6B8", "subColor": "#D4AF37", "font": "kantumruyPro" },
+    "suggestionBar": { "background": "#0B1026", "text": "#F5E6B8", "highlight": "#D4AF37" },
+    "popup": { "background": "#F5E6B8", "text": "#141B3D" }
+  }
+]

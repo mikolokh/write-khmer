@@ -1,0 +1,111 @@
+# Xcode project for Write Khmer (iPhone + iPad). Generate it on a Mac with:
+#   ./gradlew :core:assembleKhmerCoreReleaseXCFramework   (from the repository root)
+#   cd ios && xcodegen generate && open WriteKhmer.xcodeproj
+# See ios/README.md.
+name: WriteKhmer
+options:
+  bundleIdPrefix: com.writekhmer
+  deploymentTarget:
+    iOS: "15.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+
+settings:
+  base:
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2" # iPhone and iPad
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: "" # your Apple Developer team ID (Xcode → Signing & Capabilities)
+    DEAD_CODE_STRIPPING: YES
+
+targets:
+  WriteKhmer:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+        excludes: ["PrivacyInfo.xcprivacy"]
+      - path: App/PrivacyInfo.xcprivacy
+        buildPhase: resources
+      - path: Shared
+    dependencies:
+      - target: WriteKhmerKeyboard
+      - framework: ../core/build/XCFrameworks/release/KhmerCore.xcframework
+        embed: false # static: linked into each binary
+    entitlements:
+      path: App/WriteKhmer.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.writekhmer.keyboard
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Write Khmer
+        LSRequiresIPhoneOS: true
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.writekhmer.keyboard
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+
+  WriteKhmerKeyboard:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Keyboard
+        excludes: ["PrivacyInfo.xcprivacy"]
+      - path: Keyboard/PrivacyInfo.xcprivacy
+        buildPhase: resources
+      - path: Shared
+    dependencies:
+      - framework: ../core/build/XCFrameworks/release/KhmerCore.xcframework
+        embed: false
+    entitlements:
+      path: Keyboard/WriteKhmerKeyboard.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.writekhmer.keyboard
+    info:
+      path: Keyboard/Info.plist
+      properties:
+        CFBundleDisplayName: Write Khmer
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.keyboard-service
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).KeyboardViewController
+          NSExtensionAttributes:
+            PrimaryLanguage: km
+            IsASCIICapable: false
+            PrefersRightToLeft: false
+            # Optional for the user. Only used for vibration and for sharing learned words with the app;
+            # the keyboard has no network code.
+            RequestsOpenAccess: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.writekhmer.keyboard.keyboard
+        APPLICATION_EXTENSION_API_ONLY: YES
+
+schemes:
+  WriteKhmer:
+    build:
+      targets:
+        WriteKhmer: all
+        WriteKhmerKeyboard: all
+    run:
+      config: Debug
+    archive:
+      config: Release

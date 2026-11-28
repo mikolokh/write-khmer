@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://khmerkb.org/schemas/layout.schema.json",
+  "title": "Khmer Keyboard layout",
+  "description": "A keyboard layout. Each key types `main` on tap, `sub` on swipe-down, and offers `variants` on long-press. Combining marks get a ◌ label automatically.",
+  "type": "object",
+  "required": ["id", "language"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$" },
+    "version": { "type": "integer", "minimum": 1, "default": 1 },
+    "name": { "$ref": "#/$defs/localized" },
+    "language": { "type": "string", "examples": ["km", "en"] },
+    "shiftBehavior": {
+      "enum": ["swapSub", "uppercase"],
+      "default": "swapSub",
+      "description": "swapSub: shift shows sub characters as main (Khmer). uppercase: shift upper-cases (Latin)."
+    },
+    "digits": {
+      "enum": ["khmer", "arabic"],
+      "default": "khmer",
+      "description": "Default digit style. Number keys are written with Khmer digits as `main` and ASCII digits as `sub`; 'arabic' swaps them."
+    },
+    "import": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Ids of layouts whose pages are merged into this layout (e.g. shared symbol pages)."
+    },
+    "pages": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/page" },
+      "description": "The first page is the 'main' page."
+    }
+  },
+  "$defs": {
+    "localized": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "en": { "type": "string" }, "km": { "type": "string" } }
+    },
+    "page": {
+      "type": "object",
+      "required": ["id", "rows"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string" },
+        "rows": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/row" } }
+      }
+    },
+    "row": {
+      "type": "object",
+      "required": ["keys"],
+      "additionalProperties": false,
+      "properties": {
+        "only": { "enum": ["4row", "5row"], "description": "Show this row only in this row mode." },
+        "keys": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/key" } }
+      }
+    },
+    "variant": {
+      "oneOf": [
+        { "type": "string", "minLength": 1 },
+        {
+          "type": "object",
+          "required": ["text"],
+          "additionalProperties": false,
+          "properties": {
+            "text": { "type": "string", "minLength": 1 },
+            "label": { "type": "string" }
+          }
+        }
+      ]
+    },
+    "key": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": ["char", "shift", "backspace", "space", "zwsp", "enter", "page", "language", "emoji"],
+          "default": "char"
+        },
+        "main": { "type": "string", "description": "Typed on tap (may be several code points, e.g. \"ាំ\")." },
+        "sub": { "type": "string", "description": "Typed on swipe-down; drawn small in the top corner." },
+        "variants": { "type": "array", "items": { "$ref": "#/$defs/variant" } },
+        "label": { "type": "string" },
+        "subLabel": { "type": "string" },
+        "width": { "type": "number", "exclusiveMinimum": 0, "default": 1 },
+        "target": { "type": "string", "description": "Page id for type 'page'; 'main' means the first page." },
+        "a11y": { "$ref": "#/$defs/localized" }
+      },
+      "allOf": [
+        { "if": { "properties": { "type": { "const": "char" } } }, "then": { "required": ["main"] } },
+        { "if": { "properties": { "type": { "const": "page" } }, "required": ["type"] }, "then": { "required": ["target"] } }
+      ]
+    }
+  }
+}

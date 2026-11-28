@@ -1,0 +1,342 @@
+{
+  "$schema": "../../../../../schemas/layout.schema.json",
+  "id": "symbols",
+  "version": 1,
+  "name": { "en": "Symbols", "km": "និមិត្តសញ្ញា" },
+  "language": "km",
+  "pages": [
+    {
+      "id": "symbols",
+      "rows": [
+        {
+          "keys": [
+            { "main": "១", "sub": "1" }, { "main": "២", "sub": "2" }, { "main": "៣", "sub": "3" },
+            { "main": "៤", "sub": "4" }, { "main": "៥", "sub": "5" }, { "main": "៦", "sub": "6" },
+            { "main": "៧", "sub": "7" }, { "main": "៨", "sub": "8" }, { "main": "៩", "sub": "9" },
+            { "main": "០", "sub": "0" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "@" }, { "main": "#" },
+            { "main": "៛", "sub": "$", "variants": ["€", "£", "¥", "฿", "₫"] },
+            { "main": "%", "sub": "‰" }, { "main": "&" },
+            { "main": "-", "sub": "_", "variants": ["–", "—"] },
+            { "main": "+", "sub": "=" }, { "main": "(" }, { "main": ")" },
+            { "main": "/", "sub": "\\" }
+          ]
+        },
+        {
+          "keys": [
+            { "type": "page", "target": "symbols2", "label": "#+=", "width": 1.5, "a11y": { "en": "more symbols", "km": "និមិត្តសញ្ញាបន្ថែម" } },
+            { "main": "«", "sub": "»" }, { "main": "*" }, { "main": "\"", "sub": "'" },
+            { "main": ":" }, { "main": ";" }, { "main": "!" }, { "main": ",", "sub": "៖" },
+            { "type": "backspace", "label": "⌫", "width": 1.5, "a11y": { "en": "delete", "km": "លុប" } }
+          ]
+        },
+        {
+          "keys": [
+            { "type": "page", "target": "main", "label": "កខគ", "width": 1.5, "a11y": { "en": "letters", "km": "អក្សរ" } },
+            { "type": "language", "label": "🌐", "a11y": { "en": "switch language", "km": "ប្ដូរភាសា" } },
+            { "main": "?", "sub": "!", "a11y": { "en": "question mark", "km": "សញ្ញាសួរ" } },
+            { "type": "space", "label": "ដកឃ្លា", "width": 3.5, "a11y": { "en": "space", "km": "ដកឃ្លា" } },
+            { "main": ".", "sub": "…" },
+            { "main": "។", "sub": "៕" },
+            { "type": "enter", "label": "⏎", "width": 1.5, "a11y": { "en": "return", "km": "បញ្ចូល" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "symbols2",
+      "rows": [
+        {
+          "keys": [
+            { "main": "[" }, { "main": "]" }, { "main": "{" }, { "main": "}" }, { "main": "#" },
+            { "main": "%" }, { "main": "^" }, { "main": "*" }, { "main": "+" }, { "main": "=" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "_" }, { "main": "\\" }, { "main": "|" }, { "main": "~" }, { "main": "<" },
+            { "main": ">" }, { "main": "€" }, { "main": "£" }, { "main": "¥" }, { "main": "•" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "ៗ" }, { "main": "៖" }, { "main": "៘" }, { "main": "៙" }, { "main": "៚" },
+            { "main": "°" }, { "main": "©" }, { "main": "§" },
+            { "type": "backspace", "label": "⌫", "width": 2, "a11y": { "en": "delete", "km": "លុប" } }
+          ]
+        },
+        {
+          "keys": [
+            { "type": "page", "target": "symbols", "label": "១២៣", "width": 1.5, "a11y": { "en": "numbers and symbols", "km": "លេខ និងនិមិត្តសញ្ញា" } },
+            { "type": "language", "label": "🌐", "a11y": { "en": "switch language", "km": "ប្ដូរភាសា" } },
+            { "type": "space", "label": "ដកឃ្លា", "width": 5.5, "a11y": { "en": "space", "km": "ដកឃ្លា" } },
+            { "type": "enter", "label": "⏎", "width": 2, "a11y": { "en": "return", "km": "បញ្ចូល" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emoji",
+      "rows": [
+        {
+          "keys": [
+            { "main": "😀" }, { "main": "😃" }, { "main": "😄" }, { "main": "😁" }, { "main": "😆" },
+            { "main": "😅" }, { "main": "🤣" }, { "main": "😂" }, { "main": "🙂" }, { "main": "🙃" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "😉" }, { "main": "😊" }, { "main": "😇" }, { "main": "🥰" }, { "main": "😍" },
+            { "main": "🤩" }, { "main": "😘" }, { "main": "😗" }, { "main": "😚" }, { "main": "😙" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "😋" }, { "main": "😛" }, { "main": "😜" }, { "main": "🤪" },
+            { "main": "😝" }, { "main": "🤗" }, { "main": "🤭" }, { "main": "😎" },
+            { "type": "backspace", "label": "⌫", "width": 2, "a11y": { "en": "delete", "km": "លុប" } }
+          ]
+        },
+        {
+          "keys": [
+            { "type": "page", "target": "main", "label": "កខគ", "width": 1.5, "a11y": { "en": "letters", "km": "អក្សរ" } },
+            { "type": "page", "target": "emoji", "label": "😀", "a11y": { "en": "emoji: smileys", "km": "រូបអារម្មណ៍៖ មុខញញឹម" } },
+            { "type": "page", "target": "emojiFeelings", "label": "😢", "a11y": { "en": "emoji: feelings", "km": "រូបអារម្មណ៍៖ អារម្មណ៍" } },
+            { "type": "page", "target": "emojiPeople", "label": "👍", "a11y": { "en": "emoji: hands and people", "km": "រូបអារម្មណ៍៖ ដៃ និងមនុស្ស" } },
+            { "type": "page", "target": "emojiLove", "label": "❤️", "a11y": { "en": "emoji: love and celebration", "km": "រូបអារម្មណ៍៖ ស្នេហា និងពិធីបុណ្យ" } },
+            { "type": "page", "target": "emojiFood", "label": "🍜", "a11y": { "en": "emoji: food and drink", "km": "រូបអារម្មណ៍៖ អាហារ និងភេសជ្ជៈ" } },
+            { "type": "page", "target": "emojiNature", "label": "🐶", "a11y": { "en": "emoji: animals and nature", "km": "រូបអារម្មណ៍៖ សត្វ និងធម្មជាតិ" } },
+            { "type": "page", "target": "emojiThings", "label": "⚽", "a11y": { "en": "emoji: activities, travel and things", "km": "រូបអារម្មណ៍៖ សកម្មភាព ការធ្វើដំណើរ និងរបស់របរ" } },
+            { "type": "enter", "label": "⏎", "width": 1.5, "a11y": { "en": "return", "km": "បញ្ចូល" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emojiFeelings",
+      "rows": [
+        {
+          "keys": [
+            { "main": "🤔" }, { "main": "🤫" }, { "main": "😐" }, { "main": "😑" }, { "main": "😶" },
+            { "main": "😏" }, { "main": "😒" }, { "main": "🙄" }, { "main": "😬" }, { "main": "😌" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "😔" }, { "main": "😪" }, { "main": "😴" }, { "main": "😷" }, { "main": "🤒" },
+            { "main": "🤕" }, { "main": "🤢" }, { "main": "🥵" }, { "main": "🥶" }, { "main": "😵" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "🥺" }, { "main": "😢" }, { "main": "😭" }, { "main": "😱" },
+            { "main": "😤" }, { "main": "😡" }, { "main": "🤯" }, { "main": "😳" },
+            { "type": "backspace", "label": "⌫", "width": 2, "a11y": { "en": "delete", "km": "លុប" } }
+          ]
+        },
+        {
+          "keys": [
+            { "type": "page", "target": "main", "label": "កខគ", "width": 1.5, "a11y": { "en": "letters", "km": "អក្សរ" } },
+            { "type": "page", "target": "emoji", "label": "😀", "a11y": { "en": "emoji: smileys", "km": "រូបអារម្មណ៍៖ មុខញញឹម" } },
+            { "type": "page", "target": "emojiFeelings", "label": "😢", "a11y": { "en": "emoji: feelings", "km": "រូបអារម្មណ៍៖ អារម្មណ៍" } },
+            { "type": "page", "target": "emojiPeople", "label": "👍", "a11y": { "en": "emoji: hands and people", "km": "រូបអារម្មណ៍៖ ដៃ និងមនុស្ស" } },
+            { "type": "page", "target": "emojiLove", "label": "❤️", "a11y": { "en": "emoji: love and celebration", "km": "រូបអារម្មណ៍៖ ស្នេហា និងពិធីបុណ្យ" } },
+            { "type": "page", "target": "emojiFood", "label": "🍜", "a11y": { "en": "emoji: food and drink", "km": "រូបអារម្មណ៍៖ អាហារ និងភេសជ្ជៈ" } },
+            { "type": "page", "target": "emojiNature", "label": "🐶", "a11y": { "en": "emoji: animals and nature", "km": "រូបអារម្មណ៍៖ សត្វ និងធម្មជាតិ" } },
+            { "type": "page", "target": "emojiThings", "label": "⚽", "a11y": { "en": "emoji: activities, travel and things", "km": "រូបអារម្មណ៍៖ សកម្មភាព ការធ្វើដំណើរ និងរបស់របរ" } },
+            { "type": "enter", "label": "⏎", "width": 1.5, "a11y": { "en": "return", "km": "បញ្ចូល" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emojiPeople",
+      "rows": [
+        {
+          "keys": [
+            { "main": "👍" }, { "main": "👎" }, { "main": "👌" }, { "main": "✌️" }, { "main": "🤞" },
+            { "main": "🤟" }, { "main": "🤙" }, { "main": "👋" }, { "main": "👏" }, { "main": "🙌" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "🙏" }, { "main": "🤝" }, { "main": "💪" }, { "main": "👊" }, { "main": "✊" },
+            { "main": "👉" }, { "main": "👈" }, { "main": "☝️" }, { "main": "👇" }, { "main": "✋" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "🙋" }, { "main": "👀" }, { "main": "🧠" }, { "main": "👶" },
+            { "main": "👦" }, { "main": "👧" }, { "main": "👨" }, { "main": "👩" },
+            { "type": "backspace", "label": "⌫", "width": 2, "a11y": { "en": "delete", "km": "លុប" } }
+          ]
+        },
+        {
+          "keys": [
+            { "type": "page", "target": "main", "label": "កខគ", "width": 1.5, "a11y": { "en": "letters", "km": "អក្សរ" } },
+            { "type": "page", "target": "emoji", "label": "😀", "a11y": { "en": "emoji: smileys", "km": "រូបអារម្មណ៍៖ មុខញញឹម" } },
+            { "type": "page", "target": "emojiFeelings", "label": "😢", "a11y": { "en": "emoji: feelings", "km": "រូបអារម្មណ៍៖ អារម្មណ៍" } },
+            { "type": "page", "target": "emojiPeople", "label": "👍", "a11y": { "en": "emoji: hands and people", "km": "រូបអារម្មណ៍៖ ដៃ និងមនុស្ស" } },
+            { "type": "page", "target": "emojiLove", "label": "❤️", "a11y": { "en": "emoji: love and celebration", "km": "រូបអារម្មណ៍៖ ស្នេហា និងពិធីបុណ្យ" } },
+            { "type": "page", "target": "emojiFood", "label": "🍜", "a11y": { "en": "emoji: food and drink", "km": "រូបអារម្មណ៍៖ អាហារ និងភេសជ្ជៈ" } },
+            { "type": "page", "target": "emojiNature", "label": "🐶", "a11y": { "en": "emoji: animals and nature", "km": "រូបអារម្មណ៍៖ សត្វ និងធម្មជាតិ" } },
+            { "type": "page", "target": "emojiThings", "label": "⚽", "a11y": { "en": "emoji: activities, travel and things", "km": "រូបអារម្មណ៍៖ សកម្មភាព ការធ្វើដំណើរ និងរបស់របរ" } },
+            { "type": "enter", "label": "⏎", "width": 1.5, "a11y": { "en": "return", "km": "បញ្ចូល" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emojiLove",
+      "rows": [
+        {
+          "keys": [
+            { "main": "❤️" }, { "main": "🧡" }, { "main": "💛" }, { "main": "💚" }, { "main": "💙" },
+            { "main": "💜" }, { "main": "🖤" }, { "main": "🤍" }, { "main": "💔" }, { "main": "💕" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "💞" }, { "main": "💓" }, { "main": "💗" }, { "main": "💖" }, { "main": "💘" },
+            { "main": "💝" }, { "main": "💋" }, { "main": "💯" }, { "main": "✨" }, { "main": "🔥" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "🎉" }, { "main": "🎊" }, { "main": "🎁" }, { "main": "🎂" },
+            { "main": "🎈" }, { "main": "🥳" }, { "main": "🏆" }, { "main": "🌹" },
+            { "type": "backspace", "label": "⌫", "width": 2, "a11y": { "en": "delete", "km": "លុប" } }
+          ]
+        },
+        {
+          "keys": [
+            { "type": "page", "target": "main", "label": "កខគ", "width": 1.5, "a11y": { "en": "letters", "km": "អក្សរ" } },
+            { "type": "page", "target": "emoji", "label": "😀", "a11y": { "en": "emoji: smileys", "km": "រូបអារម្មណ៍៖ មុខញញឹម" } },
+            { "type": "page", "target": "emojiFeelings", "label": "😢", "a11y": { "en": "emoji: feelings", "km": "រូបអារម្មណ៍៖ អារម្មណ៍" } },
+            { "type": "page", "target": "emojiPeople", "label": "👍", "a11y": { "en": "emoji: hands and people", "km": "រូបអារម្មណ៍៖ ដៃ និងមនុស្ស" } },
+            { "type": "page", "target": "emojiLove", "label": "❤️", "a11y": { "en": "emoji: love and celebration", "km": "រូបអារម្មណ៍៖ ស្នេហា និងពិធីបុណ្យ" } },
+            { "type": "page", "target": "emojiFood", "label": "🍜", "a11y": { "en": "emoji: food and drink", "km": "រូបអារម្មណ៍៖ អាហារ និងភេសជ្ជៈ" } },
+            { "type": "page", "target": "emojiNature", "label": "🐶", "a11y": { "en": "emoji: animals and nature", "km": "រូបអារម្មណ៍៖ សត្វ និងធម្មជាតិ" } },
+            { "type": "page", "target": "emojiThings", "label": "⚽", "a11y": { "en": "emoji: activities, travel and things", "km": "រូបអារម្មណ៍៖ សកម្មភាព ការធ្វើដំណើរ និងរបស់របរ" } },
+            { "type": "enter", "label": "⏎", "width": 1.5, "a11y": { "en": "return", "km": "បញ្ចូល" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emojiFood",
+      "rows": [
+        {
+          "keys": [
+            { "main": "🍚" }, { "main": "🍜" }, { "main": "🍲" }, { "main": "🍛" }, { "main": "🍝" },
+            { "main": "🍕" }, { "main": "🍔" }, { "main": "🍟" }, { "main": "🌭" }, { "main": "🥪" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "🍗" }, { "main": "🍖" }, { "main": "🥩" }, { "main": "🍤" }, { "main": "🍣" },
+            { "main": "🥗" }, { "main": "🍳" }, { "main": "🍞" }, { "main": "🍰" }, { "main": "🍪" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "☕" }, { "main": "🍵" }, { "main": "🍹" }, { "main": "🥤" },
+            { "main": "🍺" }, { "main": "🥭" }, { "main": "🍌" }, { "main": "🍉" },
+            { "type": "backspace", "label": "⌫", "width": 2, "a11y": { "en": "delete", "km": "លុប" } }
+          ]
+        },
+        {
+          "keys": [
+            { "type": "page", "target": "main", "label": "កខគ", "width": 1.5, "a11y": { "en": "letters", "km": "អក្សរ" } },
+            { "type": "page", "target": "emoji", "label": "😀", "a11y": { "en": "emoji: smileys", "km": "រូបអារម្មណ៍៖ មុខញញឹម" } },
+            { "type": "page", "target": "emojiFeelings", "label": "😢", "a11y": { "en": "emoji: feelings", "km": "រូបអារម្មណ៍៖ អារម្មណ៍" } },
+            { "type": "page", "target": "emojiPeople", "label": "👍", "a11y": { "en": "emoji: hands and people", "km": "រូបអារម្មណ៍៖ ដៃ និងមនុស្ស" } },
+            { "type": "page", "target": "emojiLove", "label": "❤️", "a11y": { "en": "emoji: love and celebration", "km": "រូបអារម្មណ៍៖ ស្នេហា និងពិធីបុណ្យ" } },
+            { "type": "page", "target": "emojiFood", "label": "🍜", "a11y": { "en": "emoji: food and drink", "km": "រូបអារម្មណ៍៖ អាហារ និងភេសជ្ជៈ" } },
+            { "type": "page", "target": "emojiNature", "label": "🐶", "a11y": { "en": "emoji: animals and nature", "km": "រូបអារម្មណ៍៖ សត្វ និងធម្មជាតិ" } },
+            { "type": "page", "target": "emojiThings", "label": "⚽", "a11y": { "en": "emoji: activities, travel and things", "km": "រូបអារម្មណ៍៖ សកម្មភាព ការធ្វើដំណើរ និងរបស់របរ" } },
+            { "type": "enter", "label": "⏎", "width": 1.5, "a11y": { "en": "return", "km": "បញ្ចូល" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emojiNature",
+      "rows": [
+        {
+          "keys": [
+            { "main": "🐶" }, { "main": "🐱" }, { "main": "🐭" }, { "main": "🐰" }, { "main": "🦊" },
+            { "main": "🐻" }, { "main": "🐼" }, { "main": "🐯" }, { "main": "🦁" }, { "main": "🐮" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "🐷" }, { "main": "🐔" }, { "main": "🐦" }, { "main": "🐟" }, { "main": "🐘" },
+            { "main": "🐒" }, { "main": "🦋" }, { "main": "🐍" }, { "main": "🌸" }, { "main": "🌺" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "🌳" }, { "main": "🌴" }, { "main": "🌞" }, { "main": "🌙" },
+            { "main": "⭐" }, { "main": "🌈" }, { "main": "🌧️" }, { "main": "🌊" },
+            { "type": "backspace", "label": "⌫", "width": 2, "a11y": { "en": "delete", "km": "លុប" } }
+          ]
+        },
+        {
+          "keys": [
+            { "type": "page", "target": "main", "label": "កខគ", "width": 1.5, "a11y": { "en": "letters", "km": "អក្សរ" } },
+            { "type": "page", "target": "emoji", "label": "😀", "a11y": { "en": "emoji: smileys", "km": "រូបអារម្មណ៍៖ មុខញញឹម" } },
+            { "type": "page", "target": "emojiFeelings", "label": "😢", "a11y": { "en": "emoji: feelings", "km": "រូបអារម្មណ៍៖ អារម្មណ៍" } },
+            { "type": "page", "target": "emojiPeople", "label": "👍", "a11y": { "en": "emoji: hands and people", "km": "រូបអារម្មណ៍៖ ដៃ និងមនុស្ស" } },
+            { "type": "page", "target": "emojiLove", "label": "❤️", "a11y": { "en": "emoji: love and celebration", "km": "រូបអារម្មណ៍៖ ស្នេហា និងពិធីបុណ្យ" } },
+            { "type": "page", "target": "emojiFood", "label": "🍜", "a11y": { "en": "emoji: food and drink", "km": "រូបអារម្មណ៍៖ អាហារ និងភេសជ្ជៈ" } },
+            { "type": "page", "target": "emojiNature", "label": "🐶", "a11y": { "en": "emoji: animals and nature", "km": "រូបអារម្មណ៍៖ សត្វ និងធម្មជាតិ" } },
+            { "type": "page", "target": "emojiThings", "label": "⚽", "a11y": { "en": "emoji: activities, travel and things", "km": "រូបអារម្មណ៍៖ សកម្មភាព ការធ្វើដំណើរ និងរបស់របរ" } },
+            { "type": "enter", "label": "⏎", "width": 1.5, "a11y": { "en": "return", "km": "បញ្ចូល" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emojiThings",
+      "rows": [
+        {
+          "keys": [
+            { "main": "⚽" }, { "main": "🏀" }, { "main": "🏸" }, { "main": "🎮" }, { "main": "🎵" },
+            { "main": "🎤" }, { "main": "🎬" }, { "main": "📷" }, { "main": "📱" }, { "main": "💻" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "🚗" }, { "main": "🏍️" }, { "main": "🚲" }, { "main": "🚌" }, { "main": "✈️" },
+            { "main": "🚤" }, { "main": "🏠" }, { "main": "🏫" }, { "main": "🛕" }, { "main": "🏖️" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "💰" }, { "main": "📚" }, { "main": "✏️" }, { "main": "⏰" },
+            { "main": "💡" }, { "main": "🇰🇭" }, { "main": "✅" }, { "main": "❌" },
+            { "type": "backspace", "label": "⌫", "width": 2, "a11y": { "en": "delete", "km": "លុប" } }
+          ]
+        },
+        {
+          "keys": [
+            { "type": "page", "target": "main", "label": "កខគ", "width": 1.5, "a11y": { "en": "letters", "km": "អក្សរ" } },
+            { "type": "page", "target": "emoji", "label": "😀", "a11y": { "en": "emoji: smileys", "km": "រូបអារម្មណ៍៖ មុខញញឹម" } },
+            { "type": "page", "target": "emojiFeelings", "label": "😢", "a11y": { "en": "emoji: feelings", "km": "រូបអារម្មណ៍៖ អារម្មណ៍" } },
+            { "type": "page", "target": "emojiPeople", "label": "👍", "a11y": { "en": "emoji: hands and people", "km": "រូបអារម្មណ៍៖ ដៃ និងមនុស្ស" } },
+            { "type": "page", "target": "emojiLove", "label": "❤️", "a11y": { "en": "emoji: love and celebration", "km": "រូបអារម្មណ៍៖ ស្នេហា និងពិធីបុណ្យ" } },
+            { "type": "page", "target": "emojiFood", "label": "🍜", "a11y": { "en": "emoji: food and drink", "km": "រូបអារម្មណ៍៖ អាហារ និងភេសជ្ជៈ" } },
+            { "type": "page", "target": "emojiNature", "label": "🐶", "a11y": { "en": "emoji: animals and nature", "km": "រូបអារម្មណ៍៖ សត្វ និងធម្មជាតិ" } },
+            { "type": "page", "target": "emojiThings", "label": "⚽", "a11y": { "en": "emoji: activities, travel and things", "km": "រូបអារម្មណ៍៖ សកម្មភាព ការធ្វើដំណើរ និងរបស់របរ" } },
+            { "type": "enter", "label": "⏎", "width": 1.5, "a11y": { "en": "return", "km": "បញ្ចូល" } }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://khmerkb.org/schemas/theme.schema.json",
+  "title": "Khmer Keyboard theme",
+  "description": "Keyboard theme (.kktheme). Every property except id has a default. Colours are #RRGGBB or #RRGGBBAA. Themes must meet WCAG AA (4.5:1) for key labels; the app warns when they do not.",
+  "type": "object",
+  "required": ["id"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{0,63}$" },
+    "version": { "type": "integer", "minimum": 1, "default": 1 },
+    "name": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "en": { "type": "string" }, "km": { "type": "string" } }
+    },
+    "appearance": { "enum": ["light", "dark"], "default": "light" },
+    "background": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "type": { "enum": ["solid", "gradient", "image"], "default": "solid" },
+        "color": { "$ref": "#/$defs/color", "default": "#D1D4DA" },
+        "colors": { "type": "array", "items": { "$ref": "#/$defs/color" } },
+        "angle": { "type": "number", "minimum": -360, "maximum": 360, "default": 90 },
+        "image": { "type": "string", "description": "Local photo file name; never included in share codes." },
+        "blur": { "type": "number", "minimum": 0, "maximum": 25, "default": 0 },
+        "dim": { "type": "number", "minimum": 0, "maximum": 1, "default": 0 }
+      },
+      "allOf": [
+        { "if": { "properties": { "type": { "const": "gradient" } }, "required": ["type"] }, "then": { "required": ["colors"], "properties": { "colors": { "minItems": 2 } } } },
+        { "if": { "properties": { "type": { "const": "image" } }, "required": ["type"] }, "then": { "required": ["image"] } }
+      ]
+    },
+    "key": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "color": { "$ref": "#/$defs/color", "default": "#FFFFFF" },
+        "opacity": { "type": "number", "minimum": 0, "maximum": 1, "default": 1 },
+        "cornerRadius": { "type": "number", "minimum": 0, "maximum": 32, "default": 6 },
+        "borderWidth": { "type": "number", "minimum": 0, "maximum": 6, "default": 0 },
+        "borderColor": { "$ref": "#/$defs/color" },
+        "shadowColor": { "$ref": "#/$defs/color" },
+        "shadowRadius": { "type": "number", "minimum": 0, "maximum": 16, "default": 0 },
+        "shadowOffsetY": { "type": "number", "minimum": -8, "maximum": 8, "default": 1 },
+        "pressedColor": { "$ref": "#/$defs/color" }
+      }
+    },
+    "functionKey": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "color": { "$ref": "#/$defs/color", "default": "#ADB3BC" },
+        "opacity": { "type": "number", "minimum": 0, "maximum": 1, "default": 1 }
+      }
+    },
+    "label": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mainColor": { "$ref": "#/$defs/color", "default": "#111111" },
+        "subColor": { "$ref": "#/$defs/color", "default": "#4A4F57" },
+        "font": { "enum": ["notoSansKhmer", "kantumruyPro", "system"], "default": "notoSansKhmer" },
+        "mainSize": { "type": "number", "minimum": 10, "maximum": 40, "default": 22 },
+        "subSize": { "type": "number", "minimum": 8, "maximum": 24, "default": 11 }
+      }
+    },
+    "suggestionBar": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "background": { "$ref": "#/$defs/color" },
+        "text": { "$ref": "#/$defs/color" },
+        "highlight": { "$ref": "#/$defs/color" }
+      }
+    },
+    "popup": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "background": { "$ref": "#/$defs/color" },
+        "text": { "$ref": "#/$defs/color" }
+      }
+    },
+    "pressAnimation": { "enum": ["none", "scale", "ripple", "glow"], "default": "scale" }
+  },
+  "$defs": {
+    "color": { "type": "string", "pattern": "^#([0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})$" }
+  }
+}

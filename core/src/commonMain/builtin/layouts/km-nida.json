@@ -1,0 +1,124 @@
+{
+  "$schema": "../../../../../schemas/layout.schema.json",
+  "id": "km-nida",
+  "version": 1,
+  "name": { "en": "Khmer (NiDA)", "km": "ខ្មែរ (NiDA)" },
+  "language": "km",
+  "shiftBehavior": "swapSub",
+  "digits": "khmer",
+  "import": ["symbols"],
+  "pages": [
+    {
+      "id": "letters",
+      "rows": [
+        {
+          "only": "5row",
+          "keys": [
+            { "main": "១", "sub": "!", "width": 0.9167 },
+            { "main": "២", "sub": "ៗ", "width": 0.9167 },
+            { "main": "៣", "sub": "\"", "width": 0.9167 },
+            { "main": "៤", "sub": "៛", "width": 0.9167 },
+            { "main": "៥", "sub": "%", "width": 0.9167 },
+            { "main": "៦", "sub": "៍", "width": 0.9167 },
+            { "main": "៧", "sub": "័", "width": 0.9167 },
+            { "main": "៨", "sub": "៏", "width": 0.9167 },
+            { "main": "៩", "sub": "(", "width": 0.9167 },
+            { "main": "០", "sub": ")", "width": 0.9167 },
+            { "main": "ឥ", "sub": "៌", "width": 0.9167, "variants": ["ឦ"] },
+            { "main": "ឲ", "sub": "=", "width": 0.9167, "variants": ["ឱ", "ឳ"] }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "ឆ", "sub": "ឈ", "variants": ["១"] },
+            { "main": "ឹ", "sub": "ឺ", "variants": ["២"] },
+            { "main": "េ", "sub": "ែ", "variants": ["៣", "ឯ", "ឰ"] },
+            { "main": "រ", "sub": "ឬ", "variants": ["៤", "ឫ"] },
+            { "main": "ត", "sub": "ទ", "variants": ["៥"] },
+            { "main": "យ", "sub": "ួ", "variants": ["៦"] },
+            { "main": "ុ", "sub": "ូ", "variants": ["៧", "ឧ", "ឨ", "ឩ", "ឪ"] },
+            { "main": "ិ", "sub": "ី", "variants": ["៨", "ឥ", "ឦ"] },
+            { "main": "ោ", "sub": "ៅ", "variants": ["៩", "ឱ", "ឲ", "ឳ"] },
+            { "main": "ផ", "sub": "ភ", "variants": ["០"] },
+            { "main": "ៀ", "sub": "ឿ" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "ា", "sub": "ាំ", "variants": [ { "text": "឴", "label": "AQ" }, { "text": "឵", "label": "AA" } ] },
+            { "main": "ស", "sub": "ៃ", "variants": ["ឝ", "ឞ"] },
+            { "main": "ដ", "sub": "ឌ" },
+            { "main": "ថ", "sub": "ធ" },
+            { "main": "ង", "sub": "អ", "variants": ["ឣ", "ឤ"] },
+            { "main": "ហ", "sub": "ះ", "variants": ["ៈ"] },
+            { "main": "្", "sub": "ញ", "a11y": { "en": "coeng (subscript)", "km": "ជើង" } },
+            { "main": "ក", "sub": "គ" },
+            { "main": "ល", "sub": "ឡ", "variants": ["ឭ", "ឮ"] },
+            { "main": "ើ", "sub": "ោះ" },
+            { "main": "់", "sub": "៉", "variants": ["ៈ"] }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "ឋ", "sub": "ឍ" },
+            { "main": "ខ", "sub": "ឃ" },
+            { "main": "ច", "sub": "ជ" },
+            { "main": "វ", "sub": "េះ" },
+            { "main": "ប", "sub": "ព" },
+            { "main": "ន", "sub": "ណ" },
+            { "main": "ម", "sub": "ំ" },
+            { "main": "ុំ", "sub": "ុះ" },
+            { "main": "៊", "sub": "៌", "variants": ["៉", "៍", "៎", "៏", "័", "៑", "៓", "ៈ", "ៜ", "៝"] },
+            { "type": "backspace", "label": "⌫", "width": 2, "a11y": { "en": "delete", "km": "លុប" } }
+          ]
+        },
+        {
+          "keys": [
+            { "type": "page", "target": "symbols", "label": "១២៣", "width": 1.5, "a11y": { "en": "numbers and symbols", "km": "លេខ និងនិមិត្តសញ្ញា" } },
+            { "type": "language", "label": "🌐", "a11y": { "en": "switch language", "km": "ប្ដូរភាសា" } },
+            { "main": "?", "sub": "!", "a11y": { "en": "question mark", "km": "សញ្ញាសួរ" } },
+            { "type": "space", "label": "ដកឃ្លា", "width": 4, "a11y": { "en": "space", "km": "ដកឃ្លា" } },
+            { "type": "page", "target": "special", "label": "ឥឯ", "a11y": { "en": "special Khmer letters", "km": "ស្រៈពេញតួ និងសញ្ញា" } },
+            { "type": "emoji", "label": "☺", "a11y": { "en": "emoji", "km": "រូបអារម្មណ៍" } },
+            { "type": "enter", "label": "⏎", "width": 1.5, "a11y": { "en": "return", "km": "បញ្ចូល" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special",
+      "rows": [
+        {
+          "keys": [
+            { "main": "ឥ" }, { "main": "ឦ" }, { "main": "ឧ" }, { "main": "ឨ" }, { "main": "ឩ" },
+            { "main": "ឪ" }, { "main": "ឫ" }, { "main": "ឬ" }, { "main": "ឭ" }, { "main": "ឮ" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "ឯ" }, { "main": "ឰ" }, { "main": "ឱ" }, { "main": "ឲ" }, { "main": "ឳ" },
+            { "main": "ឣ" }, { "main": "ឤ" }, { "main": "ឝ" }, { "main": "ឞ" }, { "main": "ៗ" }
+          ]
+        },
+        {
+          "keys": [
+            { "main": "ៈ" }, { "main": "៌" }, { "main": "៍" }, { "main": "៎" },
+            { "main": "៏" }, { "main": "័" }, { "main": "៑", "variants": ["៓"] }, { "main": "៝", "variants": ["ៜ"] },
+            { "type": "backspace", "label": "⌫", "width": 2, "a11y": { "en": "delete", "km": "លុប" } }
+          ]
+        },
+        {
+          "keys": [
+            { "type": "page", "target": "main", "label": "កខគ", "width": 1.5, "a11y": { "en": "letters", "km": "អក្សរ" } },
+            { "type": "language", "label": "🌐", "a11y": { "en": "switch language", "km": "ប្ដូរភាសា" } },
+            { "main": "?", "sub": "!", "a11y": { "en": "question mark", "km": "សញ្ញាសួរ" } },
+            { "type": "space", "label": "ដកឃ្លា", "width": 3.5, "a11y": { "en": "space", "km": "ដកឃ្លា" } },
+            { "main": "៖", "sub": "៘", "variants": ["៛", "៙", "៚"] },
+            { "main": "។", "sub": "៕" },
+            { "type": "enter", "label": "⏎", "width": 1.5, "a11y": { "en": "return", "km": "បញ្ចូល" } }
+          ]
+        }
+      ]
+    }
+  ]
+}

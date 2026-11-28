@@ -1,0 +1,61 @@
+# Builds the iPhone/iPad app on a GitHub macOS runner, so it can be checked without owning a Mac.
+# 1. runs the shared engine's tests natively on the iOS simulator (Kotlin/Native)
+# 2. builds KhmerCore.xcframework
+# 3. generates the Xcode project and compiles the app + keyboard for the simulator (unsigned)
+name: iOS
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Gradle cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+            ~/.konan
+          key: gradle-${{ runner.os }}-${{ hashFiles('**/*.gradle.kts', 'gradle/wrapper/gradle-wrapper.properties') }}
+
+      - name: Engine tests on the iOS simulator
+        run: |
+          chmod +x gradlew
+          ./gradlew :core:iosSimulatorArm64Test --console=plain
+
+      - name: Build KhmerCore.xcframework
+        run: ./gradlew :core:assembleKhmerCoreReleaseXCFramework --console=plain
+
+      - name: Generate the Xcode project
+        run: |
+          brew install xcodegen
+          cd ios && xcodegen generate
+
+      - name: Build app + keyboard for the simulator (iPhone and iPad)
+        run: |
+          set -o pipefail
+          xcodebuild -project ios/WriteKhmer.xcodeproj -scheme WriteKhmer \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -configuration Debug CODE_SIGNING_ALLOWED=NO build | tee xcodebuild.log
+
+      - name: Upload logs and test reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-build-logs
+          path: |
+            xcodebuild.log
+            core/build/reports/tests/
+          if-no-files-found: ignore

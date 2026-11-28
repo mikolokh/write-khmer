@@ -1,0 +1,42 @@
+# Starter English next-word pairs (hand-made, original to this project).
+# word<TAB>next words separated by spaces, most likely first. The user's own typing is learned on top of this.
+thank	you
+thanks	for so
+how	are about much many
+are	you we they
+you	are can have
+what	is are do time
+where	are is
+see	you
+good	morning night luck job
+have	to been fun
+going	to
+want	to
+need	to
+nice	to day
+let	me us
+talk	to later
+of	the course
+in	the
+on	the
+at	the home
+for	the you
+to	the be do
+is	the it not
+it	is was
+this	is
+that	is
+happy	birthday new
+excuse	me
+would	you like be
+can	you we
+will	be
+looking	forward
+take	care
+very	much good
+as	well soon
+right	now
+go	to home
+come	back
+call	me you
+wait	for

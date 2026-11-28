@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">សរសេរខ្មែរ</string>
+    <string name="ime_name">សរសេរខ្មែរ</string>
+    <string name="subtype_km">ខ្មែរ</string>
+    <string name="subtype_en">អង់គ្លេស</string>
+
+    <string name="tab_setup">រៀបចំ</string>
+    <string name="tab_settings">ការកំណត់</string>
+    <string name="tab_themes">រចនាប័ទ្ម</string>
+    <string name="tab_test">សាកល្បង</string>
+
+    <string name="setup_title">បើកក្ដារចុច</string>
+    <string name="setup_step1">១. បើក «សរសេរខ្មែរ» នៅក្នុងការកំណត់ក្ដារចុច។</string>
+    <string name="setup_step1_button">បើកការកំណត់ក្ដារចុច</string>
+    <string name="setup_step2">២. ជ្រើសរើសវាជាក្ដារចុចបច្ចុប្បន្ន។</string>
+    <string name="setup_step2_button">ជ្រើសរើសក្ដារចុច</string>
+    <string name="setup_done">✓ រួចរាល់</string>
+    <string name="setup_privacy">ដំណើរការដោយគ្មានអ៊ីនធឺណិតទាំងស្រុង។ អ្វីដែលអ្នកវាយមិនត្រូវបានប្រមូល ឬផ្ញើទៅកន្លែងណាឡើយ។ កម្មវិធីនេះគ្មានសិទ្ធិប្រើអ៊ីនធឺណិតទេ។</string>
+    <string name="setup_tips">គន្លឹះ៖ ចុចគ្រាប់ចុចដើម្បីបានអក្សរធំ អូសចុះដើម្បីបានអក្សរតូច ចុចឱ្យយូរដើម្បីមើលអក្សរបន្ថែម។ អូសគ្រាប់ដកឃ្លាដើម្បីប្ដូរ ខ្មែរ ⇄ អង់គ្លេស។ អូសឡើងឬចុះដោយម្រាមដៃពីរដើម្បីប្ដូររវាង ៤ និង ៥ ជួរ។ ចុច ⌫ ឱ្យយូរ ឬអូសវាទៅឆ្វេង ដើម្បីលុបមួយពាក្យម្ដង។</string>
+
+    <string name="about_title">អំពី</string>
+    <string name="tab_about">អំពី</string>
+    <string name="about_purpose_title">ហេតុអ្វីបានជាមានក្ដារចុចនេះ?</string>
+    <string name="about_purpose">សរសេរខ្មែរ គឺជាក្ដារចុចខ្មែរឥតគិតថ្លៃ ដែលបង្កើតឡើងដើម្បីឱ្យការវាយអក្សរខ្មែរនៅលើទូរស័ព្ទ មានភាពងាយស្រួល ត្រឹមត្រូវ និងមានឯកជនភាព។ វាប្រើលំដាប់អក្ខរាវិរុទ្ធយូនីកូដខ្មែរស្តង់ដារ ជួយអ្នកផ្សំព្យាង្គឱ្យបានត្រឹមត្រូវ ហើយដំណើរការដោយគ្មានអ៊ីនធឺណិតទាំងស្រុង៖ អ្វីដែលអ្នកវាយ មិនដែលចេញពីទូរស័ព្ទរបស់អ្នកឡើយ។</string>
+    <string name="about_goals_title">គោលដៅរបស់យើង</string>
+    <string name="about_goal_1">ធ្វើឱ្យការវាយអក្សរខ្មែរយូនីកូដឱ្យបានត្រឹមត្រូវ ងាយស្រួលសម្រាប់មនុស្សគ្រប់គ្នា។</string>
+    <string name="about_goal_2">រក្សាឱ្យនៅឥតគិតថ្លៃ គ្មានពាណិជ្ជកម្ម និងគ្មានការប្រមូលទិន្នន័យ។</string>
+    <string name="about_goal_3">បន្តអភិវឌ្ឍ៖ វចនានុក្រមខ្មែរពេញលេញ ការណែនាំពាក្យកាន់តែល្អ ការពិនិត្យអក្ខរាវិរុទ្ធ និងកំណែសម្រាប់ iPhone។</string>
+    <string name="support_title">គាំទ្រគម្រោងនេះ</string>
+    <string name="support_body">សរសេរខ្មែរ គឺជាគម្រោងឯករាជ្យ។ ប្រសិនបើវាមានប្រយោជន៍សម្រាប់អ្នក អ្នកអាចគាំទ្រការអភិវឌ្ឍបន្ថែម ដោយស្កេនកូដ QR ខាងក្រោម តាមកម្មវិធីធនាគាររបស់អ្នក។ សូមអរគុណ! 🙏</string>
+    <string name="support_same_phone">ប្រើទូរស័ព្ទនេះ? ចុច «រក្សាទុក / ចែករំលែក QR» រួចជ្រើសរើសកម្មវិធីធនាគាររបស់អ្នក ឬរក្សាទុករូបភាព ហើយស្កេនវាពីវិចិត្រសាល។</string>
+    <string name="support_share">រក្សាទុក / ចែករំលែក QR</string>
+    <string name="support_qr_missing">កូដ QR នឹងមានឆាប់ៗនេះ</string>
+    <string name="support_qr_description">កូដ QR សម្រាប់បរិច្ចាគ</string>
+    <string name="support_open_link">បើកតំណបង់ប្រាក់</string>
+    <string name="about_dictionary">ឯកសារយោងអក្ខរាវិរុទ្ធ៖ វចនានុក្រមខ្មែរ ឆ្នាំ២០២២ ក្រុមប្រឹក្សាជាតិភាសាខ្មែរ រាជបណ្ឌិត្យសភាកម្ពុជា។ ទិន្នន័យវចនានុក្រមនឹងត្រូវបញ្ចូល នៅពេលមានអាជ្ញាប័ណ្ណ។</string>
+
+    <string name="settings_rows">ជួរ</string>
+    <string name="settings_rows4">៤ ជួរ</string>
+    <string name="settings_rows5">៥ ជួរ (មានជួរលេខ)</string>
+    <string name="settings_swipe">ចម្ងាយអូសចុះ៖ %1$d dp</string>
+    <string name="settings_longpress">រយៈពេលចុចយូរ៖ %1$d ms</string>
+    <string name="settings_backspace_cluster">គ្រាប់លុបលុបមួយព្យាង្គទាំងមូល (ស្ត្រី)</string>
+    <string name="settings_arabic_digits">លេខអារ៉ាប់ (123) ជំនួសលេខខ្មែរ (១២៣)</string>
+    <string name="settings_haptics">ញ័រពេលចុចគ្រាប់</string>
+    <string name="settings_sounds">សំឡេងពេលចុចគ្រាប់</string>
+    <string name="settings_space_swipe">អូសគ្រាប់ដកឃ្លាដើម្បីប្ដូរភាសា</string>
+    <string name="settings_space_cursor">ចុចគ្រាប់ដកឃ្លាឱ្យយូរដើម្បីផ្លាស់ទីទស្សន៍ទ្រនិច</string>
+    <string name="settings_two_finger">អូសម្រាមដៃពីរដើម្បីប្ដូរ ៤/៥ ជួរ</string>
+    <string name="settings_suggestions">ការណែនាំពាក្យ</string>
+    <string name="settings_suggest_emoji">ណែនាំរូបអារម្មណ៍សម្រាប់ពាក្យ (ស្រលាញ់ → ❤️)</string>
+    <string name="settings_learn_words">រៀនពាក្យដែលខ្ញុំវាយ</string>
+    <string name="settings_learn_words_hint">ពាក្យដែលបានរៀន និងពាក្យដែលអ្នកវាយបន្ទាប់ពីវា ត្រូវបានរក្សាទុកតែនៅលើទូរស័ព្ទនេះប៉ុណ្ណោះ ហើយមិនត្រូវបានរៀននៅក្នុងប្រអប់ពាក្យសម្ងាត់ អ៊ីមែល ឬអាសយដ្ឋានគេហទំព័រឡើយ។ ការបិទនេះនឹងបញ្ឈប់ការរៀន ប៉ុន្តែពាក្យដែលបានរៀនរួចនៅតែមាន រហូតដល់អ្នកសម្អាតវា។</string>
+    <string name="settings_clear_words">សម្អាតពាក្យដែលបានរៀន</string>
+    <string name="settings_clear_words_confirm">លុបពាក្យ និងគូពាក្យទាំងអស់ដែលក្ដារចុចបានរៀនពីការវាយរបស់អ្នក? បញ្ជីពាក្យដែលមានស្រាប់មិនត្រូវបានប៉ះពាល់ទេ។ មិនអាចត្រឡប់វិញបានទេ។</string>
+    <string name="settings_clear_words_yes">សម្អាត</string>
+    <string name="settings_clear_words_done">✓ បានសម្អាតពាក្យដែលបានរៀន</string>
+    <string name="settings_show_words">មើលពាក្យដែលបានរៀន</string>
+    <string name="cancel">បោះបង់</string>
+    <string name="back">ត្រឡប់</string>
+    <string name="words_title">ពាក្យដែលបានរៀន (%1$d)</string>
+    <string name="words_search">ស្វែងរក</string>
+    <string name="words_empty">មិនទាន់មានពាក្យដែលបានរៀននៅឡើយទេ។ ពាក្យដែលអ្នកវាយដោយក្ដារចុចនេះនឹងបង្ហាញនៅទីនេះ។</string>
+    <string name="words_no_match">គ្មានពាក្យដែលត្រូវនឹងការស្វែងរករបស់អ្នកទេ។</string>
+    <string name="words_count">ប្រើ %1$d ដង</string>
+    <string name="words_remove">លុប</string>
+    <string name="settings_shifter_after">ដាក់ ៉ ៊ នៅក្រោយជើង (លំដាប់ត្រូវគ្នា)</string>
+
+    <string name="themes_mode">រូបរាង</string>
+    <string name="themes_system">តាមប្រព័ន្ធ</string>
+    <string name="themes_light">ភ្លឺ</string>
+    <string name="themes_dark">ងងឹត</string>
+    <string name="themes_fixed">រចនាប័ទ្មតែមួយ</string>
+    <string name="themes_contrast_warning">កម្រិតពន្លឺទាប</string>
+    <string name="themes_active">កំពុងប្រើ</string>
+
+    <string name="test_hint">វាយនៅទីនេះ ដើម្បីសាកល្បងក្ដារចុច</string>
+</resources>

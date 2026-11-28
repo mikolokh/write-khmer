@@ -1,0 +1,198 @@
+# Word → emoji suggestions (hand-made, original to this project). Khmer and English in one file.
+# word<TAB>emoji emoji …  (most fitting first). English words are lowercase; matching ignores case.
+# --- Khmer
+ស្រលាញ់	❤️ 🥰 😍
+ស្នេហា	❤️ 💕
+បេះដូង	❤️
+សប្បាយ	😊 😄
+សប្បាយចិត្ត	😊 😄
+រីករាយ	😊 🎉
+សើច	😂 🤣
+ញញឹម	😊 🙂
+យំ	😢 😭
+កើតទុក្ខ	😢 😞
+ខឹង	😡 😠
+ខ្លាច	😨 😱
+អស់កម្លាំង	😩 😴
+ដេក	😴 🛌
+ឈឺ	🤒 😷
+ឈឺក្បាល	🤕
+គិត	🤔
+អរគុណ	🙏 😊
+សូមអរគុណ	🙏
+សុំទោស	🙏 😔
+ជម្រាបសួរ	🙏 👋
+សួស្តី	👋 😊
+លាហើយ	👋
+ល្អ	👍 👌
+ល្អណាស់	👍 👏
+អបអរសាទរ	🎉 👏
+ខួបកំណើត	🎂 🎉 🎁
+អំណោយ	🎁
+បុណ្យ	🎉
+ចូលឆ្នាំ	🎉 🎊
+រៀបការ	💍 💒
+បាយ	🍚
+ញ៉ាំបាយ	🍚 😋
+ញ៉ាំ	😋 🍽️
+ឆ្ងាញ់	😋 🤤
+ឃ្លាន	😋 🍽️
+អាហារ	🍽️ 🍜
+ម្ហូប	🍲 🍜
+កាហ្វេ	☕
+តែ	🍵
+ទឹក	💧 🚰
+នំ	🍰 🍪
+នំបុ័ង	🍞 🥖
+ត្រី	🐟
+មាន់	🐔 🍗
+សាច់	🥩 🍖
+ផ្លែឈើ	🍎 🍌
+ស្វាយ	🥭
+ចេក	🍌
+ដូង	🥥
+ម្នាស់	🍍
+ក្រូច	🍊
+ឪឡឹក	🍉
+ផ្កា	🌸 🌺
+ផ្កាឈូក	🪷
+ដើមឈើ	🌳
+ព្រះអាទិត្យ	☀️
+ព្រះច័ន្ទ	🌙
+ផ្កាយ	⭐
+ភ្លៀង	🌧️ ☔
+ក្តៅ	🥵 🔥
+ត្រជាក់	🥶
+ភ្លើង	🔥
+សមុទ្រ	🌊 🏖️
+ភ្នំ	⛰️
+ផ្ទះ	🏠
+សាលារៀន	🏫
+ឡាន	🚗
+ម៉ូតូ	🏍️
+កង់	🚲
+យន្តហោះ	✈️
+ទូក	🚤
+ទូរស័ព្ទ	📱
+លុយ	💰 💵
+ប្រាក់	💰
+សៀវភៅ	📚 📖
+រៀន	📚 ✏️
+ការងារ	💼
+ឆ្កែ	🐶
+ឆ្មា	🐱
+ដំរី	🐘
+កីឡា	⚽ 🏅
+បាល់ទាត់	⚽
+តន្ត្រី	🎵 🎶
+ចម្រៀង	🎵 🎤
+រាំ	💃 🕺
+ថត	📷
+រូបថត	📷
+កម្ពុជា	🇰🇭
+ខ្មែរ	🇰🇭
+អង្គរវត្ត	🛕 🇰🇭
+វត្ត	🛕
+# --- English
+love	❤️ 🥰 😍
+heart	❤️
+happy	😊 😄
+smile	😊 🙂
+laugh	😂 🤣
+lol	😂 🤣
+haha	😂
+funny	😂
+sad	😢 😞
+cry	😢 😭
+angry	😡 😠
+scared	😨 😱
+tired	😩 😴
+sleep	😴
+sleepy	😴
+sick	🤒 😷
+think	🤔
+cool	😎
+wow	😮 🤩
+thanks	🙏 😊
+thank	🙏
+please	🙏
+sorry	😔 🙏
+hello	👋 😊
+hi	👋
+bye	👋
+goodbye	👋
+yes	👍
+ok	👌 👍
+okay	👌 👍
+good	👍
+great	👍 🎉
+nice	👌 😊
+awesome	🤩 🔥
+congratulations	🎉 👏
+congrats	🎉 👏
+party	🎉 🥳
+birthday	🎂 🎉 🎁
+gift	🎁
+wedding	💍 💒
+food	🍽️ 😋
+eat	😋 🍽️
+hungry	😋 🍽️
+delicious	😋 🤤
+yummy	😋
+breakfast	🍳 ☕
+lunch	🍱
+dinner	🍽️
+rice	🍚
+coffee	☕
+tea	🍵
+water	💧
+cake	🍰
+pizza	🍕
+beer	🍺
+fish	🐟
+chicken	🐔 🍗
+fruit	🍎
+banana	🍌
+mango	🥭
+flower	🌸 🌹
+tree	🌳
+sun	☀️
+sunny	☀️
+moon	🌙
+star	⭐
+rain	🌧️ ☔
+hot	🥵 🔥
+cold	🥶
+fire	🔥
+beach	🏖️
+sea	🌊
+mountain	⛰️
+home	🏠
+house	🏠
+school	🏫
+car	🚗
+bus	🚌
+bike	🚲
+plane	✈️
+travel	✈️ 🧳
+phone	📱
+money	💰 💵
+book	📚 📖
+study	📚 ✏️
+work	💼
+dog	🐶
+cat	🐱
+music	🎵 🎶
+song	🎵
+dance	💃
+photo	📷
+camera	📷
+game	🎮
+football	⚽
+soccer	⚽
+win	🏆
+cambodia	🇰🇭
+khmer	🇰🇭
+angkor	🛕
+time	⏰
+ok	👌
